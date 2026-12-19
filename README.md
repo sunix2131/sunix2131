@@ -8,7 +8,7 @@
 
 Основной стек — Java, Spring и PostgreSQL. Ещё пишу на Python, Go, C++ и TypeScript, работаю с 1С:Предприятием.
 
-Веду небольшую студию **Flovant**: сайты, Telegram-боты, парсеры и сервисы для малого бизнеса.
+Веду небольшую студию **[Flovant](https://flovant.ru)**: сайты, Telegram-боты, парсеры и сервисы для малого бизнеса. Разборы проектов — в [Telegram-канале](https://t.me/flovant) и [ВКонтакте](https://vk.com/flovant).
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
@@ -59,7 +59,7 @@
 
 К прежнему аккаунту на GitHub я потерял доступ, поэтому завёл этот и восстанавливаю здесь личные проекты. Код работодателей в эти репозитории не входит.
 
-Заказы принимаю на [Kwork](https://kwork.ru/user/skydipper2708).
+Заказы: [flovant.ru](https://flovant.ru) · [Telegram](https://t.me/skydipper2708) · [Kwork](https://kwork.ru/user/skydipper2708). Разборы проектов: [канал в Telegram](https://t.me/flovant) · [ВКонтакте](https://vk.com/flovant).
 
 ---
 
@@ -67,7 +67,7 @@
 
 ## In English
 
-Backend developer based in Saint Petersburg with 3.5+ years of commercial experience, including SberTech and T-Bank, mostly on the backend of financial systems. Main stack: Java, Spring, PostgreSQL. I also write Python, Go, C++ and TypeScript and work with 1C:Enterprise. I run Flovant, a small studio building websites, bots and services for small businesses.
+Backend developer based in Saint Petersburg with 3.5+ years of commercial experience, including SberTech and T-Bank, mostly on the backend of financial systems. Main stack: Java, Spring, PostgreSQL. I also write Python, Go, C++ and TypeScript and work with 1C:Enterprise. I run [Flovant](https://flovant.ru), a small studio building websites, bots and services for small businesses.
 
 The repositories above are personal projects, not employer code.
 
