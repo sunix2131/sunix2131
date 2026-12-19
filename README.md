@@ -8,7 +8,7 @@
 
 Основной стек — Java, Spring и PostgreSQL. Ещё пишу на Python, Go, C++ и TypeScript, работаю с 1С:Предприятием.
 
-Веду небольшую студию **[Flovant](https://flovant.ru)**: сайты, Telegram-боты, парсеры и сервисы для малого бизнеса. Разборы проектов — в [Telegram-канале](https://t.me/flovant) и [ВКонтакте](https://vk.com/flovant).
+Веду небольшую студию **[Flovant](https://flovant.ru)**: сайты, Telegram-боты, парсеры и сервисы для малого бизнеса. Разборы проектов — в [Telegram-канале](https://t.me/flovant) и [ВКонтакте](https://vk.com/flovant), кейсы — в [организации Flovant](https://github.com/Flovant).
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
